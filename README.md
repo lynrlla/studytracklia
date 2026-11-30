@@ -1,16 +1,83 @@
-# React + Vite
+# StudyTrack Lia
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Aplikasi Dashboard Tugas Kuliah Berbasis React**
 
-Currently, two official plugins are available:
+StudyTrack Lia merupakan aplikasi web sederhana yang dirancang untuk membantu mahasiswa mengelola dan memantau tugas kuliah agar lebih terorganisir.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Identitas Pengembang
 
-## React Compiler
+- **Nama:** Lia Nurlaila
+- **NIM:** 1247050039
+- **Program Studi:** Teknik Informatika
+- **Semester:** 5
+- **Universitas:** UIN Sunan Gunung Djati Bandung
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Teknologi yang Digunakan
 
-## Expanding the Oxlint configuration
+- React
+- Vite
+- JavaScript
+- CSS
+- Local Storage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Fitur Aplikasi
+
+1. **Dashboard:** Menampilkan ringkasan jumlah tugas.
+2. **Tambah Tugas:** Menambahkan tugas kuliah beserta mata kuliah dan deadline.
+3. **Edit Tugas:** Mengubah informasi tugas.
+4. **Hapus Tugas:** Menghapus tugas yang tidak diperlukan.
+5. **Pencarian:** Mencari tugas berdasarkan nama tugas atau mata kuliah.
+6. **Filter Tugas:** Menampilkan tugas berdasarkan status penyelesaian.
+7. **Pengurutan:** Mengurutkan tugas berdasarkan deadline.
+8. **Status Tugas:** Menandai tugas yang sudah selesai atau belum selesai.
+9. **Profil Saya:** Menyimpan informasi identitas mahasiswa.
+
+## Struktur Proyek
+
+```text
+studytracklia/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── SummaryCard.jsx
+│   │   ├── TaskCard.jsx
+│   │   ├── TaskForm.jsx
+│   │   └── TaskList.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Cara Menjalankan Aplikasi
+
+1. Clone repository ini.
+2. Buka folder proyek melalui terminal.
+3. Jalankan perintah:
+
+```bash
+npm install
+```
+
+4. Jalankan aplikasi:
+
+```bash
+npm run dev
+```
+
+5. Buka alamat lokal yang muncul di terminal.
+
+## Tujuan Pembuatan
+
+Aplikasi ini dibuat sebagai pemenuhan tugas mata kuliah Pengembangan Aplikasi Web dengan menerapkan konsep Component-Based UI Development menggunakan React.
+
+---
+
+**Dibuat oleh Lia Nurlaila**  
+Teknik Informatika | UIN Sunan Gunung Djati Bandung
