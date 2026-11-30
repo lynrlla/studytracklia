@@ -8,7 +8,8 @@ function Navbar() {
       </div>
 
       <div className="navbar-profile">
-        <span>Mahasiswa</span>
+        <span>Lia Nurlaila</span>
+        <small>Teknik Informatika</small>
       </div>
     </nav>
   )
